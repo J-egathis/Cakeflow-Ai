@@ -1,36 +1,66 @@
 <div align="center">
 
-<img src="client/public/logo.png" alt="CakeFlow AI Logo" width="110" />
+<!-- 🎨 ANIMATED ROYAL VIOLET HERO WAVE BANNER (MATCHING PROJECT #4C1D95 THEME) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E0B4B,45:4C1D95,100:7C3AED&height=230&section=header&text=CakeFlow%20AI&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Smart%20QR%20Ordering%20%E2%80%A2%20Dual-Dept%20KDS%20%E2%80%A2%208-in-1%20Restaurant%20%26%20Bakery%20ERP&descAlignY=58&descSize=17" alt="CakeFlow AI Animated Banner" />
 
-# 🍰 CakeFlow AI
+<br/>
 
-### **Next-Generation Smart QR Ordering, Kitchen Display & Restaurant ERP System**
+<img src="client/public/logo.png" alt="CakeFlow AI Logo" width="105" />
 
-*An enterprise-grade, real-time restaurant, bakery & café management platform powered by React 19, Node.js, Socket.IO, and MySQL.*
-
+<!-- ⌨️ LIVE ANIMATED TYPING SVG (ROYAL VIOLET THEME) -->
 <p align="center">
-  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/React-19.2-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" /></a>
-  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/TypeScript-6.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/Vite-8.1-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /></a>
-  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/Tailwind_CSS-4.3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></a>
+  <a href="https://github.com/J-egathis/Cakeflow-Ai">
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=24&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&multiline=false&width=780&height=45&lines=%F0%9F%8D%B0+Smart+QR-Based+Contactless+Table+Ordering+System;%E2%9A%A1+Zero-Latency+Real-Time+Kitchen+Display+via+Socket.IO;%F0%9F%96%A5%EF%B8%8F+8-Tab+Executive+Admin%2C+POS+Billing+%26+80mm+Thermal+Receipts;%F0%9F%93%A6+Self-Healing+MySQL+Persistence+%26+Automated+Inventory+ERP;%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+Engineered+by+Jegathis+M+%7C+Full+Stack+Software+Developer" alt="Animated Typing Headline" />
+  </a>
+</p>
+
+<!-- 🛡️ PROJECT COLOR-THEMED TECH STACK BADGES (#4C1D95 / #5B21B6 / #111827) -->
+<p align="center">
+  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/React-19.2-4C1D95?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=111827" alt="React 19" /></a>
+  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/TypeScript-6.0-5B21B6?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=111827" alt="TypeScript 6" /></a>
+  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/Vite-8.1-4C1D95?style=for-the-badge&logo=vite&logoColor=BD34FE&labelColor=111827" alt="Vite 8" /></a>
+  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/Tailwind_CSS-4.3-5B21B6?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8&labelColor=111827" alt="Tailwind CSS 4" /></a>
+  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/Framer_Motion-12.4-7C3AED?style=for-the-badge&logo=framer&logoColor=ffffff&labelColor=111827" alt="Framer Motion" /></a>
   <br/>
-  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
-  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/MySQL-Sequelize_ORM-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
-  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/Socket.IO-Real--Time-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" /></a>
-  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/JWT-Auth_Security-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" /></a>
-  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge" alt="License: MIT" /></a>
+  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/Node.js-Express_4-4C1D95?style=for-the-badge&logo=nodedotjs&logoColor=339933&labelColor=111827" alt="Node.js Express" /></a>
+  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/MySQL-Sequelize_ORM-5B21B6?style=for-the-badge&logo=mysql&logoColor=4479A1&labelColor=111827" alt="MySQL Sequelize" /></a>
+  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/Socket.IO-Real--Time_Engine-7C3AED?style=for-the-badge&logo=socketdotio&logoColor=ffffff&labelColor=111827" alt="Socket.IO" /></a>
+  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/JWT-RBAC_Security-4C1D95?style=for-the-badge&logo=jsonwebtokens&logoColor=F59E0B&labelColor=111827" alt="JWT Security" /></a>
+  <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/License-MIT-5B21B6?style=for-the-badge&labelColor=111827" alt="MIT License" /></a>
 </p>
 
+<!-- 🚀 QUICK NAVIGATION PILLS -->
 <p align="center">
-  <a href="#-executive-overview">Overview</a> •
-  <a href="#-system-architecture--real-time-flow">Architecture</a> •
-  <a href="#-key-platform-modules">Key Modules</a> •
-  <a href="#-role-based-access-control-rbac">User Roles</a> •
-  <a href="#-technology-stack">Tech Stack</a> •
-  <a href="#-database-schema">Database</a> •
-  <a href="#-getting-started">Quick Start</a> •
-  <a href="#-api--websocket-reference">API Reference</a>
+  <a href="#-theme--design-identity"><kbd>🎨 Theme Identity</kbd></a>&nbsp;
+  <a href="#-executive-overview"><kbd>🌟 Overview</kbd></a>&nbsp;
+  <a href="#-themed-system-architecture"><kbd>🏗 Architecture</kbd></a>&nbsp;
+  <a href="#-core-platform-modules"><kbd>✨ Core Modules</kbd></a>&nbsp;
+  <a href="#-role-based-access-control-rbac"><kbd>👥 RBAC Roles</kbd></a>&nbsp;
+  <a href="#-database-schema"><kbd>🗄 MySQL Schema</kbd></a>&nbsp;
+  <a href="#-quick-start--installation"><kbd>🚀 Quick Start</kbd></a>&nbsp;
+  <a href="#-developer-profile"><kbd>👨‍💻 Developer</kbd></a>
 </p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Glow Divider" />
+
+</div>
+
+---
+
+## 🎨 Theme & Design Identity
+
+**CakeFlow AI** is crafted with a signature **Royal Violet & Pure Pearl** aesthetic (`Outfit` + `Space Grotesk` + `Inter` typography), engineered for high-contrast readability across bright café counters, dark kitchen displays, and customer smartphones.
+
+<div align="center">
+
+| Token | Hex Code | Live Swatch | UI Application |
+| :--- | :---: | :---: | :--- |
+| **`--primary`** | `#4C1D95` | ![#4C1D95](https://img.shields.io/badge/%20%20%20%20-4C1D95?style=flat-square&color=4C1D95) | Primary CTAs, Active Navigation, Brand Badges & Selection Glow |
+| **`--primary-hover`** | `#5B21B6` | ![#5B21B6](https://img.shields.io/badge/%20%20%20%20-5B21B6?style=flat-square&color=5B21B6) | Interactive Button Hover States, Card Accents & Active Borders |
+| **`--accent-glow`** | `#7C3AED` | ![#7C3AED](https://img.shields.io/badge/%20%20%20%20-7C3AED?style=flat-square&color=7C3AED) | Live Order Pulse (`pulseGlow`), KDS Alerts & Radial Menu Highlights |
+| **`--bg-main`** | `#FFFFFF` | ![#FFFFFF](https://img.shields.io/badge/%20%20%20%20-FFFFFF?style=flat-square&color=FFFFFF) | Clean Glassmorphic Surfaces (`backdrop-filter: blur(16px)`) |
+| **`--secondary`** | `#D1D5DB` | ![#D1D5DB](https://img.shields.io/badge/%20%20%20%20-D1D5DB?style=flat-square&color=D1D5DB) | Crisp Structural Borders, Table Dividers & Input Frames |
+| **`--text-primary`** | `#111827` | ![#111827](https://img.shields.io/badge/%20%20%20%20-111827?style=flat-square&color=111827) | High-Contrast Obsidian Typography & Thermal Receipt Ink |
 
 </div>
 
@@ -38,44 +68,87 @@
 
 ## 🌟 Executive Overview
 
-**CakeFlow AI** transforms traditional bakeries, cafés, and dine-in restaurants into a synchronized, zero-latency digital ecosystem. Every dining table is equipped with a unique, cryptographically tokenized **Smart QR Code**. Guests scan the code on their smartphone to launch an instant, app-free digital menu bound directly to their table.
+**CakeFlow AI** transforms bakeries, food courts, and dine-in restaurants into a synchronized, zero-latency digital ecosystem. Every dining table is assigned a unique, cryptographically tokenized **Smart QR Code**. Customers scan the QR code on their smartphone to open a zero-install digital menu automatically locked to their table.
 
-When an order is placed, **Socket.IO** streams it in milliseconds to specialized **Kitchen Display Systems (KDS)**—intelligently splitting items between the **Cake Studio** and **Snacks Kitchen**—while updating the **Admin Command Center**, **Reception POS Billing Desk**, and the customer's **Live Order Tracker** simultaneously.
+When an order is placed, **Socket.IO** streams it in milliseconds to specialized **Kitchen Display Systems (KDS)**—intelligently routing items between the **Cake Studio** and **Snacks Kitchen**—while updating the **8-Tab Admin & Reception Command Center**, **Smart Inventory Engine**, and the customer's **Live Order Progress Tracker** in real time.
 
-| Pillar | What CakeFlow AI Delivers |
-| :--- | :--- |
-| 📱 **Frictionless QR Dining** | Zero-login table detection (`/table/:tableId`), multi-round ordering, meal-time menus (*Breakfast, Lunch, Dinner*), and live preparation countdowns. |
-| 👨‍🍳 **Dual-Department KDS** | Dedicated **Cake Chef** & **Snacks Chef** queues with item-level status progression, prep timers, rejection workflows, and instant out-of-stock broadcasting. |
-| 🖥️ **8-in-1 Admin & POS ERP** | Unified executive console covering AI Analytics, Reception Billing, Smart Table Floor Map, Food & Category Studio, Sold/Unsold Tracker, Inventory, and Finance/Expense Ledger. |
-| 🛡️ **Self-Healing Persistence** | Pure MySQL relational engine with Sequelize ORM, automated schema migrations, GST rate locking, and content-hashed image storage backed up in MySQL (`StoredImages`). |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 Frictionless QR Table Dining</h3>
+      <ul>
+        <li><b>Zero-Login Table Detection</b> via <code>/table/:tableId</code></li>
+        <li><b>Multi-Meal Filtering</b> (<i>Breakfast, Lunch, Dinner</i>)</li>
+        <li><b>Multi-Round Ordering</b> on the same active table bill</li>
+        <li><b>Live Countdown Timers</b> & stage-by-stage progress bar</li>
+        <li><b>Instant Digital GST Invoice</b> at <code>/receipt/:orderId</code></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>👨‍🍳 Dual-Department Kitchen KDS</h3>
+      <ul>
+        <li><b>Automated Split Routing</b> to <i>Cake Chef</i> & <i>Snacks Chef</i></li>
+        <li><b>7-Stage Pipeline</b> (<i>Pending → Decorating → Ready → Served</i>)</li>
+        <li><b>1-Click Out-of-Stock Broadcast</b> across all guest phones</li>
+        <li><b>Structured Rejection Flow</b> with reason codes & chef notes</li>
+        <li><b>Live Preparation Timers</b> per order and per round</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🖥️ 8-in-1 Admin & Reception POS</h3>
+      <ul>
+        <li><b>Executive Analytics</b> with Recharts & AI demand forecasts</li>
+        <li><b>Reception POS Desk</b> with Cash, UPI, Card & Split settlement</li>
+        <li><b>80mm Direct Thermal Printing</b> (<code>#pos-thermal-print-container</code>)</li>
+        <li><b>Smart Table Floor Map</b> with dynamic QR generator</li>
+        <li><b>Adaptive UI</b>: Desktop Sidebar, Tablet Rail & Mobile Radial Menu</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Self-Healing MySQL & Inventory ERP</h3>
+      <ul>
+        <li><b>Pure MySQL + Sequelize ORM</b> with zero-config auto-migrations</li>
+        <li><b>Automated Stock Deduction</b> linked to recipe ingredients</li>
+        <li><b>Sold vs. Unsold Wastage Tracker</b> & daily P&L accounting</li>
+        <li><b>Historical GST Rate Lock</b> per order for accurate tax audits</li>
+        <li><b>Hybrid Image Store</b>: Content-hashed disk cache + MySQL binary backup</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Glow Divider" />
 
 ---
 
-## 🏗 System Architecture & Real-Time Flow
+## 🏗 Themed System Architecture
 
-### High-Level Architecture
+### 1. Real-Time Multi-Client Architecture
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#4C1D95', 'primaryTextColor': '#FFFFFF', 'primaryBorderColor': '#7C3AED', 'lineColor': '#7C3AED', 'secondaryColor': '#5B21B6', 'tertiaryColor': '#F3F4F6', 'tertiaryTextColor': '#111827', 'clusterBkg': '#F9FAFB', 'clusterBorder': '#4C1D95'}}}%%
 flowchart LR
-    subgraph Clients["🌐 Multi-Role Client Views (React 19 + Vite)"]
+    subgraph Clients["🌐 Multi-Role Client Views (React 19 + Vite 8 + Tailwind v4)"]
         QR["📱 Customer QR Menu\n(/table/:tableId)"]
-        KDS["👨‍🍳 Kitchen Display (KDS)\n(Cake & Snacks Chefs)"]
-        POS["🖥️ Admin & Reception POS\n(8-Tab Command Center)"]
+        KDS["👨‍🍳 Dual Kitchen KDS\n(Cake & Snacks Chefs)"]
+        POS["🖥️ 8-Tab Admin & POS\n(Reception & Analytics)"]
     end
 
     subgraph Backend["⚙️ CakeFlow AI Core Server (Node.js + Express)"]
-        API["REST API Layer\n(/api/* + JWT Auth)"]
-        WS["Socket.IO Engine\n(Bi-Directional Events)"]
-        IMG["Hybrid Image Store\n(Content-Hashed + DB Restore)"]
+        API["🔐 REST API + JWT Auth\n(/api/* + Response Cache)"]
+        WS["⚡ Socket.IO Real-Time Hub\n(Global & Room Broadcasts)"]
+        IMG["🖼️ Hybrid Image Engine\n(SHA-256 Disk + DB Restore)"]
     end
 
-    subgraph Storage["🗄️ Relational Data Layer"]
-        DB[("MySQL Database\n(Sequelize ORM)")]
-        FS[("Static Disk Cache\n(/uploads)")]
+    subgraph Storage["🗄️ Persistence Layer"]
+        DB[("🐬 MySQL 8 Database\n(9 Auto-Migrated Tables)")]
+        FS[("📂 Static Uploads Cache\n(/uploads Immutable)")]
     end
 
     QR <-->|"REST + WebSocket"| API
-    KDS <-->|"REST + WebSocket"| WS
+    KDS <-->|"Live KDS Stream"| WS
     POS <-->|"REST + WebSocket"| API
     API <--> WS
     API <--> DB
@@ -84,113 +157,122 @@ flowchart LR
     IMG <--> DB
 ```
 
-### End-to-End Real-Time Order Lifecycle
+### 2. End-to-End Real-Time Order Lifecycle
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'actorBkg': '#4C1D95', 'actorTextColor': '#FFFFFF', 'actorBorder': '#7C3AED', 'signalColor': '#5B21B6', 'signalTextColor': '#111827', 'labelBoxBkgColor': '#4C1D95', 'labelTextColor': '#FFFFFF', 'loopTextColor': '#4C1D95', 'noteBkgColor': '#5B21B6', 'noteTextColor': '#FFFFFF'}}}%%
 sequenceDiagram
     autonumber
     actor Guest as 📱 Table Guest
     participant Server as ⚡ Express + Socket.IO
-    participant MySQL as 🗄️ MySQL Database
+    participant MySQL as 🗄️ MySQL Engine
     actor Chef as 👨‍🍳 Kitchen KDS
     actor Cashier as 💰 Reception POS
 
-    Guest->>Server: Scan Table QR (/table/:id) & Fetch Active Menu
-    Server->>MySQL: Query visible Products, Categories & Table Session
-    MySQL-->>Guest: Render Digital Menu + Live Table Status
-    Guest->>Server: Place Order (Round 1 / Subsequent Rounds)
-    Server->>MySQL: Persist Order, OrderItems & Deduct Linked Inventory
+    Guest->>Server: Scan Table QR (/table/:id) & Load Menu
+    Server->>MySQL: Fetch Active Menu, Categories & Table State
+    MySQL-->>Guest: Render Royal-Violet Digital Menu
+    Guest->>Server: Submit Order (Round 1 / Add-on Round)
+    Server->>MySQL: Save Order + Items & Deduct Linked Inventory
     Server-->>Chef: Emit `new_order` & `new_kitchen_items`
     Server-->>Cashier: Emit `new_order` & `inventory_updated`
-    Chef->>Server: Update Status (Accepted → Preparing → Decorating → Ready)
-    Server->>MySQL: Update Order/Item Status & Prep Timestamps
-    Server-->>Guest: Emit `order_updated` (Live Progress Bar & Timer)
+    Chef->>Server: Advance Stage (Accepted → Preparing → Decorating → Ready)
+    Server->>MySQL: Persist Status & Prep Timer Timestamps
+    Server-->>Guest: Emit `order_updated` (Live Progress & Countdown)
     Server-->>Cashier: Emit `order_status_changed`
-    Cashier->>Server: Settle Bill (Cash / UPI / Card + GST Rate Lock)
-    Server->>MySQL: Mark Paid, Archive Table Session & Reset Table
-    Server-->>Guest: Digital Smart Receipt Ready (/receipt/:orderId)
+    Cashier->>Server: Settle Bill (Cash / UPI / Card + Lock GST %)
+    Server->>MySQL: Mark Paid, Print 80mm Receipt & Reset Table
+    Server-->>Guest: Digital Smart Receipt Unlocked (/receipt/:orderId)
 ```
 
 ---
 
-## ✨ Key Platform Modules
+## ✨ Core Platform Modules
 
-### 1. 📱 Contactless Customer QR Experience (`CustomerView`)
-- **Zero-App Table Binding**: Scanning a table's QR code routes directly to `/table/:tableId`, initializing a guest session bound to that table number.
-- **Smart Menu Discovery**: Filter by meal period (*Breakfast, Lunch, Dinner*), custom categories, search keywords, and curated tags (**Bestseller**, **Trending**, **Chef's Recommendation**, **Special Offer** with discount pricing).
-- **Multi-Round Table Ordering**: Guests can add additional rounds of items to an active table order seamlessly before final billing.
-- **Real-Time Order Tracker**: Live status pipeline (`Pending` → `Accepted` → `Preparing` → `Decorating` → `Quality Check` → `Ready` → `Served`) with animated progress indicators.
-- **Digital Smart Receipt**: Instant access to itemized GST invoices via `/receipt/:orderId`.
+<details open>
+<summary><b>📱 1. Contactless Customer QR Experience (<code>CustomerView.tsx</code> & <code>ReceiptView.tsx</code>)</b></summary>
+<br/>
 
-### 2. 👨‍🍳 Dual-Department Kitchen Display System (`ChefView`)
-- **Department Routing**: Automatically routes bakery/cake items to the **Cake Kitchen** and savory/beverage items to the **Snacks Kitchen**.
-- **Granular Stage Control**: Chefs advance individual items or full orders through `Accepted`, `Preparing`, `Decorating`, `Quality Check`, `Ready`, and `Delivered`.
-- **Structured Order Rejection**: Built-in rejection workflow with standardized reasons (*Out of Stock*, *Machine Issue*, *Kitchen Busy*, *Ingredient Missing*) and custom chef notes.
-- **1-Click Stock Alert Broadcast**: Chefs can toggle item stock availability directly from the kitchen screen, broadcasting `kitchen_stock_alert` and `product:updated` events to all open customer menus immediately.
+- **Instant QR Table Session**: Guests scan their table's QR code to land directly on `/table/:tableId` with automatic table identification—no app download or sign-up required.
+- **Dynamic Meal & Category Filtering**: Switch smoothly between **Breakfast**, **Lunch**, and **Dinner** menus, custom visual categories, keyword search, and highlight badges (*Bestseller*, *Trending*, *Chef Recommended*, *Special Offer*).
+- **Multi-Round Ordering**: Guests can order multiple rounds of food throughout their dining session under a single consolidated table bill.
+- **Live Preparation Tracker**: Real-time visual status stepper (`Pending` → `Accepted` → `Preparing` → `Decorating` → `Quality Check` → `Ready` → `Served`) powered by Socket.IO.
+- **Shareable Digital Receipt**: Clean, mobile-optimized invoice view at `/receipt/:orderId`.
 
-### 3. 🖥️ 8-Tab Admin & Reception Command Center (`AdminView`)
-Designed with an adaptive layout—full sidebar on desktop, compact icon rail on tablets, and a touch-friendly **Mobile Radial Menu** on smartphones:
+</details>
 
-1. **📊 Overview & AI Analytics**: Real-time revenue KPIs, order volume trends, peak hour detection, AI-driven demand & inventory forecasting, and filterable system-wide order logs.
-2. **🧾 Reception & POS Billing Desk**: Live view of active table bills, instant bill settlement (`Cash`, `UPI`, `Card`, `Split`), historical GST rate locking per order, and thermal-ready **Smart Receipt Modal**.
-3. **🪑 Smart Table Management**: Interactive floor status monitor (`Available`, `Occupied`, `Ordering`, `Preparing`, `Ready To Serve`, `Payment Pending`, `Cleaning`), guest capacity controls, and high-resolution QR code generator & downloader.
-4. **🍔 Food & Category Studio**: Full CRUD for menu items and custom categories with drag-and-drop image upload, instant **Hide/Show** visibility toggles, and real-time stock synchronization.
-5. **📈 Sold vs. Unsold Tracker**: Track daily prepared quantities against actual units sold, revenue realized, and unsold wastage.
-6. **📦 Smart Inventory Management**: Track raw materials (`kg`, `liters`, `units`), configure minimum threshold alerts (`low_stock_alert`), link inventory items to menu products, and automate stock deductions.
-7. **💼 Accounts & Finance Summary**: Consolidated financial statements combining order revenues, GST collections, inventory procurement costs, and net profit margins.
-8. **💸 Daily Expense Ledger**: Record and categorize operational shop expenses (*Raw Materials*, *Utilities*, *Staff*, *Maintenance*) with payment mode tracking.
+<details open>
+<summary><b>👨‍🍳 2. Dual-Department Kitchen Display System (<code>ChefView.tsx</code>)</b></summary>
+<br/>
+
+- **Specialized Kitchen Queues**: Dedicated views for **Cake Chefs** (`cakes` department) and **Snacks Chefs** (`snacks` department).
+- **Item & Order Stage Controls**: Granular progression through `Accepted`, `Preparing`, `Decorating`, `Quality Check`, `Ready`, and `Delivered`.
+- **Instant Stock Alert Broadcasting**: One-tap stock toggle emits `kitchen_stock_alert` and `product:updated` events to immediately mark items sold-out on every customer's phone.
+- **Structured Rejection Workflow**: Standardized rejection reasons (*Out of Stock*, *Machine Issue*, *Kitchen Busy*, *Ingredient Missing*) plus custom chef notes.
+
+</details>
+
+<details open>
+<summary><b>🖥️ 3. 8-Tab Executive Admin & Reception POS Console (<code>AdminView.tsx</code>)</b></summary>
+<br/>
+
+| Tab | Module Name | Key Capabilities |
+| :---: | :--- | :--- |
+| **01** | **📊 Overview & AI Analytics** | Revenue KPIs, interactive sales charts, peak-hour detection, AI demand forecasts & filterable order logs. |
+| **02** | **🧾 Reception & POS Billing** | Live unpaid table bills, 1-click settlement (*Cash, UPI, Card, Split*), locked GST rates & **80mm thermal receipt printing**. |
+| **03** | **🪑 Smart Table Floor Map** | Real-time table status cards (*Available, Occupied, Ordering, Preparing, Ready, Payment Pending*), capacity settings & high-res QR code download. |
+| **04** | **🍔 Food & Category Studio** | Full menu CRUD, custom category modal, drag-and-drop image upload, instant **Hide/Show** toggles & stock availability sync. |
+| **05** | **📈 Sold vs. Unsold Tracker** | Daily production vs. actual units sold breakdown, revenue realized & wastage cost analysis. |
+| **06** | **📦 Smart Inventory ERP** | Raw material stock tracking (`kg`, `L`, `units`), low-stock Socket.IO alerts, multi-product recipe linking & automatic stock deduction. |
+| **07** | **💼 Accounts & Finance P&L** | Consolidated revenue, GST tax ledger, procurement costs & net profit calculation with date-range filters. |
+| **08** | **💸 Daily Expense Ledger** | Track shop expenses (*Raw Materials, Utilities, Staff, Maintenance*) by payment mode and date. |
+
+</details>
 
 ---
 
 ## 👥 Role-Based Access Control (RBAC)
 
-CakeFlow AI enforces JWT-authenticated role guards across both API endpoints and React Router views. On first launch, the MySQL seeder automatically provisions default accounts (customizable via `.env`):
+CakeFlow AI secures all routes with **JWT authentication** and role middleware. On startup, the MySQL seeder automatically provisions default credentials (configurable via `.env` or `datas/staff_credentials.json`):
 
-| Role | Default Username | Default Password | Primary Route | Core Responsibilities |
-| :--- | :--- | :--- | :--- | :--- |
-| **Store Admin** | `admin` | `admin123` | `/admin` | Full 8-tab ERP, analytics, menu, tables, inventory & finance management |
-| **Head Cake Chef** | `chef` / `cake_chef` | `chef123` | `/chef` | Cake department KDS, baking/decorating status & kitchen stock alerts |
-| **Snacks Chef** | `snacks_chef` | `chef123` | `/chef` | Snacks & beverage department KDS, prep timers & item readiness |
-| **Floor Waiter** | `waiter` | `waiter123` | `/admin` | Table status monitoring, serving ready orders & guest assistance |
-| **Front Cashier** | `cashier` | `cashier123` | `/admin` | Reception billing desk, payment settlement & smart receipt printing |
-| **Table Guest** | `customer` *(or QR)* | `customer123` | `/table/:tableId` | Contactless QR menu browsing, ordering & live status tracking |
+| Role | Default Username | Default Password | Target Portal | Access Scope |
+| :--- | :---: | :---: | :---: | :--- |
+| **👑 Store Admin** | `admin` | `admin123` | `/admin` | Full 8-tab ERP, analytics, menu, tables, inventory, staff & finance |
+| **🎂 Cake Chef** | `cakechef` / `chef` | `chef123` | `/chef` | Cake Studio KDS, baking/decorating stages & live stock toggles |
+| **🍟 Snacks Chef** | `snackschef` | `chef123` | `/chef` | Snacks & Beverage KDS, prep timers & item readiness updates |
+| **🍽️ Floor Waiter** | `waiter` | `waiter123` | `/admin` | Active table monitoring, serving ready orders & floor coordination |
+| **💰 Front Cashier** | `cashier` | `cashier123` | `/admin` | Reception billing desk, payment settlement & 80mm thermal receipts |
+| **📱 Table Guest** | *QR Scan* / `customer` | *Passwordless* | `/table/:tableId` | Contactless table menu, multi-round ordering & live status tracking |
 
 ---
 
 ## 🛠 Technology Stack
 
-### Frontend (`/client`)
-| Technology | Version | Purpose |
-| :--- | :--- | :--- |
-| **React** | `^19.2.7` | Component-driven UI architecture |
-| **TypeScript** | `~6.0.2` | End-to-end static type safety |
-| **Vite** | `^8.1.1` | Lightning-fast HMR bundler & optimized production asset builds |
-| **Tailwind CSS** | `^4.3.3` | Modern utility-first styling & responsive design system |
-| **Framer Motion** | `^12.42.2` | Fluid micro-interactions, modal transitions & radial menu animations |
-| **Recharts** | `^3.9.2` | Interactive revenue, sales & analytics data visualizations |
-| **React Router DOM** | `^7.18.1` | Client-side SPA routing & protected role-based navigation |
-| **Socket.IO Client** | `^4.8.3` | Real-time bi-directional event synchronization |
-| **Lucide React** | `^1.25.0` | Crisp, consistent iconography |
-| **QRCode** | `^1.5.4` | Client-side dynamic table QR rendering |
+<div align="center">
 
-### Backend (`/src` & `server.js`)
-| Technology | Version | Purpose |
-| :--- | :--- | :--- |
-| **Node.js & Express** | `^4.19.2` | High-throughput REST API server & static SPA host |
-| **Socket.IO** | `^4.7.5` | Real-time pub/sub broadcasting across tables, kitchen & POS |
-| **MySQL2 & Sequelize** | `^6.37.8` | Relational database driver, ORM models & automatic schema migrations |
-| **JSON Web Token (JWT)** | `^9.0.2` | Stateless role-based authentication & route protection |
-| **bcryptjs** | `^2.4.3` | Salted password hashing via Sequelize lifecycle hooks |
-| **Multer** | `^2.3.0` | Multipart image upload processing |
-| **Compression** | `^1.8.2` | Gzip response compression for fast bundle & JSON delivery |
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nodejs,express,mysql,sequelize,git,github&theme=dark&perline=10" alt="Tech Stack Icons" />
+
+</div>
+
+<br/>
+
+| Layer | Technologies Used |
+| :--- | :--- |
+| **Frontend Architecture** | React `19.2.7`, TypeScript `6.0.2`, Vite `8.1.1`, React Router DOM `7.18.1` |
+| **Styling & Motion** | Tailwind CSS `4.3.3`, Framer Motion `12.42.2`, Lucide React Icons `1.25.0`, Google Fonts (`Outfit`, `Space Grotesk`, `Inter`) |
+| **Data Visualization** | Recharts `3.9.2`, Client/Server `qrcode` `1.5.4` |
+| **Backend Runtime & API** | Node.js, Express `4.19.2`, Compression (Gzip), Multer `2.3.0`, In-Memory Response Cache (`responseCache.js`) |
+| **Real-Time Engine** | Socket.IO `4.7.5` & Socket.IO Client `4.8.3` |
+| **Database & Security** | MySQL `8.0+` (`mysql2` `3.23.2`), Sequelize ORM `6.37.8`, JSON Web Tokens (`jsonwebtoken` `9.0.2`), `bcryptjs` `2.4.3` |
 
 ---
 
 ## 🗄 Database Schema
 
-CakeFlow AI uses **Sequelize ORM** with **MySQL** (`utf8mb4_unicode_ci`) and automatically creates and migrates all tables on startup:
+All **9 MySQL tables** are automatically created, migrated, and seeded on server startup via `src/config/mysql.js` and `src/config/seed_mysql.js`:
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#4C1D95', 'primaryTextColor': '#FFFFFF', 'primaryBorderColor': '#7C3AED', 'lineColor': '#7C3AED', 'secondaryColor': '#5B21B6', 'tertiaryColor': '#F3F4F6'}}}%%
 erDiagram
     USERS {
         int id PK
@@ -208,7 +290,6 @@ erDiagram
         float discountPrice
         boolean inStock
         boolean isHidden
-        boolean isBestseller
         longtext image
     }
     SMART_TABLES {
@@ -277,23 +358,21 @@ erDiagram
     }
 
     ORDERS ||--o{ ORDER_ITEMS : "contains"
-    PRODUCTS ||--o{ ORDER_ITEMS : "referenced by"
+    PRODUCTS ||--o{ ORDER_ITEMS : "ordered as"
     PRODUCTS ||--o{ INVENTORIES : "linked to"
 ```
 
-> **💡 Self-Healing Image Storage (`src/utils/imageStore.js`)**: Uploaded product and category images are saved to `/uploads` with content-hashed filenames (`Cache-Control: max-age=31536000, immutable`) AND backed up in the `StoredImages` MySQL table. If the server is redeployed on an ephemeral filesystem, missing files are transparently restored from MySQL on first request.
-
 ---
 
-## 📂 Project Structure
+## 📂 Project Architecture Tree
 
 ```text
 CakeFlow-AI/
-├── client/                          # React 19 + TypeScript + Vite Frontend
+├── client/                          # 🎨 React 19 + TypeScript + Vite 8 Frontend
 │   ├── public/
-│   │   └── logo.png                 # Brand logo asset
+│   │   └── logo.png                 # Brand Logo
 │   ├── src/
-│   │   ├── components/              # Modular UI & ERP sub-systems
+│   │   ├── components/              # Modular ERP & POS UI Components
 │   │   │   ├── AccountsManagement.tsx
 │   │   │   ├── InventoryManagement.tsx
 │   │   │   ├── ManageCategoriesModal.tsx
@@ -303,60 +382,51 @@ CakeFlow-AI/
 │   │   │   ├── SoldUnsoldTracker.tsx
 │   │   │   └── TableManagement.tsx
 │   │   ├── services/
-│   │   │   └── api.ts               # Axios/Fetch REST client & Socket.IO singleton
-│   │   ├── views/                   # Primary role-based application views
-│   │   │   ├── AdminView.tsx        # 8-Tab Admin & Reception POS Console
-│   │   │   ├── BillingView.tsx      # Dedicated Billing interface
-│   │   │   ├── ChefView.tsx         # Cake & Snacks Kitchen Display System (KDS)
+│   │   │   └── api.ts               # REST API Client & Socket.IO Singleton
+│   │   ├── views/                   # Role-Based Portals
+│   │   │   ├── AdminView.tsx        # 8-Tab Executive Admin & POS Console
+│   │   │   ├── BillingView.tsx      # Dedicated POS Billing View
+│   │   │   ├── ChefView.tsx         # Dual-Department Kitchen Display (KDS)
 │   │   │   ├── CustomerView.tsx     # QR Table Menu & Live Order Tracker
-│   │   │   ├── LoginView.tsx        # Staff & Role Authentication Portal
-│   │   │   ├── OrdersView.tsx       # Live Orders Monitor
+│   │   │   ├── LoginView.tsx        # Royal-Violet Authentication Portal
+│   │   │   ├── OrdersView.tsx       # Real-Time Order Stream Monitor
 │   │   │   └── ReceiptView.tsx      # Digital Customer Invoice (/receipt/:orderId)
-│   │   ├── App.tsx                  # Route guards & QR table wrapper
-│   │   ├── types.ts                 # Shared TypeScript interfaces
-│   │   ├── index.css                # Tailwind v4 & custom theme styles
-│   │   └── main.tsx                 # React DOM entry point
-│   ├── index.html
-│   ├── package.json
+│   │   ├── App.tsx                  # Protected Routes & QR Table Wrapper
+│   │   ├── types.ts                 # Shared TypeScript Interfaces
+│   │   ├── index.css                # Royal-Violet (#4C1D95) Theme & Print Rules
+│   │   └── main.tsx                 # Application Entry Point
 │   └── vite.config.ts
-├── src/                             # Express + MySQL Backend
+├── src/                             # ⚙️ Node.js + Express + MySQL Backend
 │   ├── config/
-│   │   ├── jwtSecret.js             # JWT secret resolution
-│   │   ├── mysql.js                 # Sequelize models, associations & auto-migrations
-│   │   └── seed_mysql.js            # Automated user, menu, table & inventory seeder
+│   │   ├── jwtSecret.js             # JWT Secret Configuration
+│   │   ├── mysql.js                 # Sequelize Models & Auto-Migrations
+│   │   └── seed_mysql.js            # Automated User, Menu & Table Seeder
 │   ├── middleware/
-│   │   └── auth.js                  # JWT verification & role authorization middleware
-│   ├── routes/                      # Modular REST API controllers
-│   │   ├── accounts.js              # Financial summaries & daily expense routes
-│   │   ├── analytics.js             # KPI metrics, charts & AI forecast endpoints
-│   │   ├── auth.js                  # Login & token validation routes
-│   │   ├── categories.js            # Category metadata & visibility routes
-│   │   ├── inventory.js             # Stock CRUD, product linking & wastage tracking
-│   │   ├── orders.js                # Multi-round ordering, KDS status & billing
-│   │   ├── products.js              # Menu CRUD, stock toggles & image uploads
-│   │   ├── system.js                # System settings (GST rate, store config)
-│   │   └── tables.js                # Smart table state, QR regeneration & history
+│   │   └── auth.js                  # JWT & Role Verification Guards
+│   ├── routes/                      # Modular REST API Controllers
+│   │   ├── accounts.js              # P&L Finance & Daily Expense Ledger
+│   │   ├── analytics.js             # KPI Metrics, Charts & AI Forecasts
+│   │   ├── auth.js                  # Authentication & Staff Credential Sync
+│   │   ├── categories.js            # Category CRUD & Visibility Toggles
+│   │   ├── inventory.js             # Stock Tracking & Recipe Linking
+│   │   ├── orders.js                # Multi-Round Orders, KDS & POS Billing
+│   │   ├── products.js              # Menu CRUD, Stock Alerts & Image Upload
+│   │   ├── system.js                # Global Store & GST Configuration
+│   │   └── tables.js                # Smart Tables, QR Generation & Sessions
 │   ├── sockets/
-│   │   └── index.js                 # Socket.IO room management & global broadcasters
+│   │   └── index.js                 # Socket.IO Real-Time Event Broadcasters
 │   └── utils/
-│       └── imageStore.js            # Content-hashed disk storage + MySQL binary backup
-├── datas/                           # Default JSON seed metadata
-│   ├── categories.json
-│   └── settings.json
-├── uploads/                         # Static uploaded images (auto-restored from DB)
-├── server.js                        # Unified Express + Socket.IO entry point
-├── package.json                     # Root scripts & backend dependencies
-└── vercel.json                      # Deployment routing configuration
+│       ├── imageStore.js            # SHA-256 Static Cache + MySQL DB Backup
+│       └── responseCache.js         # Fast API Response Caching Layer
+├── datas/                           # Seed & Configuration JSON Store
+├── uploads/                         # Content-Hashed Static Images
+├── server.js                        # Unified Express + Socket.IO Server
+└── package.json                     # Workspace Scripts & Dependencies
 ```
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-- **Node.js** `v18.0+` (recommended `v20+`)
-- **MySQL Server** `v8.0+` running locally or remotely
-- **npm** `v9+`
+## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
 ```bash
@@ -364,25 +434,24 @@ git clone https://github.com/J-egathis/Cakeflow-Ai.git
 cd Cakeflow-Ai
 ```
 
-### 2. Configure Environment Variables
-Create a `.env` file in the root directory:
+### 2. Configure Environment Variables (`.env`)
+Create a `.env` file in the project root:
 
 ```env
-# Server Configuration
 PORT=5001
 NODE_ENV=development
 
-# MySQL Database Credentials
+# MySQL Database Connection
 MYSQL_HOST=localhost
 MYSQL_PORT=3306
 MYSQL_USER=root
 MYSQL_PASSWORD=your_mysql_password
 MYSQL_DATABASE=cakeflow
 
-# Authentication Security
-JWT_SECRET=your_super_secret_jwt_key_here
+# JWT Security
+JWT_SECRET=super_secret_cakeflow_ai_jwt_key
 
-# Optional: Override Default Role Passwords
+# Optional Default Staff Passwords
 ADMIN_PASSWORD=admin123
 CHEF_PASSWORD=chef123
 WAITER_PASSWORD=waiter123
@@ -390,95 +459,65 @@ CASHIER_PASSWORD=cashier123
 CUSTOMER_PASSWORD=customer123
 ```
 
-> **Note:** You do **not** need to manually run any SQL scripts. On startup, `CakeFlow AI` automatically creates the `cakeflow` database, syncs all 9 tables, runs schema migrations, and seeds initial demo users, categories, products, tables, and inventory.
-
-### 3. Install Dependencies
-Installing at the root automatically installs both backend and frontend (`/client`) dependencies via `postinstall`:
-
+### 3. Install & Launch
 ```bash
+# Installs both root backend and /client frontend dependencies automatically
 npm install
-```
 
-### 4. Run in Development Mode
-Launch both the **Express + Socket.IO Backend** (`http://localhost:5001`) and **Vite React Frontend** (`http://localhost:5173`) concurrently:
-
-```bash
+# Run Backend (Port 5001) + Vite Frontend (Port 5173) concurrently
 npm run dev-all
 ```
 
-Or run them separately:
-```bash
-# Terminal 1: Backend Server
-npm run dev
-
-# Terminal 2: Frontend Vite Dev Server
-npm run client-dev
-```
-
-### 5. Build & Run for Production
-Compile the TypeScript + Vite frontend into `client/dist` and serve the entire unified application from the Express server on a single port:
-
+### 4. Production Build
 ```bash
 npm run build
 npm start
 ```
 
----
-
-## 🔌 API & WebSocket Reference
-
-### Core REST API Endpoints
-| Base Route | Key Operations |
-| :--- | :--- |
-| `POST /api/auth/login` | Authenticate staff/guest credentials and issue signed JWT |
-| `GET / POST / PUT / DELETE /api/products` | Menu item CRUD, visibility toggles, stock updates & image uploads |
-| `GET / POST / PUT / DELETE /api/categories` | Category management, custom category images & hide/show toggles |
-| `GET / POST / PUT /api/orders` | Create/append table orders, update KDS item statuses & settle bills |
-| `GET / POST / PUT / DELETE /api/tables` | Smart table management, QR code generation & table reset |
-| `GET / POST / PUT / DELETE /api/inventory` | Raw material tracking, product linking & sold/unsold wastage logs |
-| `GET / POST / DELETE /api/accounts` | Financial P&L metrics & daily shop expense ledger |
-| `GET /api/analytics` | Real-time dashboard KPIs, revenue charts & AI demand forecasts |
-| `GET / PUT /api/system` | Global store configurations & dynamic GST percentage settings |
-
-### Real-Time Socket.IO Events
-| Event Name | Direction | Description |
-| :--- | :--- | :--- |
-| `new_order` / `new_kitchen_items` | Server → Clients | Broadcasts newly placed or appended table orders to KDS & POS |
-| `order_updated` / `order_status_changed` | Server → Clients | Syncs chef stage changes and billing settlements across all views |
-| `kitchen_stock_alert` / `product:updated` | Bi-Directional | Instant out-of-stock or menu visibility update across active guest menus |
-| `inventory_updated` | Server → Clients | Real-time inventory level sync after order deductions or restocks |
-| `low_stock_alert` | Server → Clients | Triggered automatically when an ingredient drops below `minThreshold` |
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Glow Divider" />
 
 ---
 
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome!
-
-1. **Fork** the repository (`https://github.com/J-egathis/Cakeflow-Ai/fork`)
-2. **Create** your feature branch (`git checkout -b feature/AmazingFeature`)
-3. **Commit** your changes (`git commit -m 'feat: Add AmazingFeature'`)
-4. **Push** to the branch (`git push origin feature/AmazingFeature`)
-5. **Open** a Pull Request
-
----
-
-## 📄 License
-
-Distributed under the **MIT License**. See `LICENSE` for more information.
-
----
+## 👨‍💻 Developer Profile
 
 <div align="center">
 
-### 👨‍💻 Designed & Engineered by **Jegathis**
-
-**Full-Stack Developer & UI/UX Architect**
-
-[![GitHub](https://img.shields.io/badge/GitHub-@J--egathis-181717?style=for-the-badge&logo=github)](https://github.com/J-egathis)
+<!-- 🌟 ANIMATED MODERN DEVELOPER CARD IN PROJECT ROYAL VIOLET THEME (#4C1D95) -->
+<table>
+  <tr>
+    <td align="center" width="320" style="padding: 24px;">
+      <a href="https://github.com/J-egathis">
+        <img src="https://github.com/J-egathis.png?size=180" width="145" style="border-radius: 50%;" alt="Jegathis M Avatar" />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/J-egathis">
+        <img src="https://img.shields.io/badge/J--egathis%20(Jegathis%20M)-4C1D95?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=111827" alt="J-egathis (Jegathis M)" />
+      </a>
+    </td>
+    <td align="left" valign="middle" style="padding: 24px;">
+      <a href="https://github.com/J-egathis">
+        <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=22&duration=2600&pause=900&color=7C3AED&vCenter=true&width=520&height=38&lines=%F0%9F%91%8B+Name%3A+Jegathis+M;%F0%9F%92%BB+Full+Stack+Developer+And+Software+Developer;%F0%9F%9A%80+Creator+%26+Lead+Architect+of+CakeFlow+AI;%F0%9F%8C%90+github.com%2FJ-egathis" alt="Jegathis M Animated Typing Bio" />
+      </a>
+      <br/>
+      <p>
+        <b>👤 Name:</b> Jegathis M<br/>
+        <b>💼 Role:</b> Full Stack Developer And Software Developer<br/>
+        <b>🔗 Profile:</b> <a href="https://github.com/J-egathis"><b>J-egathis (Jegathis M)</b></a>
+      </p>
+      <p>
+        <a href="https://github.com/J-egathis"><img src="https://img.shields.io/badge/Role-Full_Stack_&_Software_Developer-5B21B6?style=flat-square&labelColor=111827" alt="Role Badge" /></a>
+        <a href="https://github.com/J-egathis/Cakeflow-Ai"><img src="https://img.shields.io/badge/Project-CakeFlow_AI-4C1D95?style=flat-square&labelColor=111827" alt="Project Badge" /></a>
+        <a href="https://github.com/J-egathis?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-7C3AED?style=flat-square&logo=github&labelColor=111827" alt="Explore Repositories" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-⭐ **If you found CakeFlow AI helpful or inspiring, please consider giving this repository a Star!** ⭐
+### ⭐ **If you love CakeFlow AI, give this repository a Star!** ⭐
+
+<!-- 🎨 ANIMATED ROYAL VIOLET FOOTER WAVE BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4C1D95,100:1E0B4B&height=130&section=footer&text=Crafted%20with%20%E2%9D%A4%EF%B8%8F%20by%20Jegathis%20M&fontSize=20&fontColor=ffffff&animation=twinkling&fontAlignY=68" alt="Animated Footer Wave" />
 
 </div>
