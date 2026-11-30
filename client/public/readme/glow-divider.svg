@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="100%" height="36">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4C1D95" stop-opacity="0" />
+      <stop offset="25%" stop-color="#5B21B6" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#EC4899" stop-opacity="1" />
+      <stop offset="75%" stop-color="#7C3AED" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#4C1D95" stop-opacity="0" />
+    </linearGradient>
+    <filter id="divGlow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <line x1="40" y1="18" x2="1160" y2="18" stroke="url(#divGrad)" stroke-width="3" stroke-linecap="round" filter="url(#divGlow)" />
+
+  <circle cx="600" cy="18" r="5" fill="#FFFFFF" filter="url(#divGlow)">
+    <animate attributeName="cx" values="120;1080;120" dur="5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="600" cy="18" r="6" fill="#A78BFA" filter="url(#divGlow)">
+    <animate attributeName="r" values="4;8;4" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+</svg>

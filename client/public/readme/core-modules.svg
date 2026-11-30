@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%">
+  <defs>
+    <linearGradient id="modBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B051D" />
+      <stop offset="50%" stop-color="#1E0B4B" />
+      <stop offset="100%" stop-color="#0F0624" />
+    </linearGradient>
+    <linearGradient id="cardG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#271158" />
+      <stop offset="100%" stop-color="#150833" />
+    </linearGradient>
+    <linearGradient id="accentBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="50%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="440" rx="22" fill="url(#modBg)" />
+  <rect x="2" y="2" width="1196" height="436" rx="20" fill="none" stroke="url(#accentBorder)" stroke-width="2" stroke-opacity="0.6" />
+
+  <text x="600" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+    ✨ CakeFlow AI — 4 Core Pillars &amp; 8-Tab Executive Admin Command Center
+  </text>
+
+  <!-- 4 BENTO PILLAR CARDS -->
+  <!-- Pillar 1 -->
+  <g transform="translate(35, 62)">
+    <rect width="268" height="190" rx="16" fill="url(#cardG)" stroke="#8B5CF6" stroke-width="1.5" />
+    <circle cx="242" cy="24" r="5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="20" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">📱 Contactless QR Menu</text>
+    <line x1="20" y1="48" x2="248" y2="48" stroke="#5B21B6" stroke-width="1.5" />
+    <text x="20" y="74" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Zero-Login /table/:tableId</text>
+    <text x="20" y="98" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Breakfast, Lunch &amp; Dinner</text>
+    <text x="20" y="122" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Multi-Round Table Ordering</text>
+    <text x="20" y="146" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Live Prep Timer &amp; Stepper</text>
+    <text x="20" y="170" font-family="'Consolas', monospace" font-size="11.5" font-weight="700" fill="#A78BFA">→ /receipt/:orderId Invoice</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(322, 62)">
+    <rect width="268" height="190" rx="16" fill="url(#cardG)" stroke="#EC4899" stroke-width="1.5" />
+    <circle cx="242" cy="24" r="5" fill="#F43F5E">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="20" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">👨‍🍳 Dual-Dept Kitchen KDS</text>
+    <line x1="20" y1="48" x2="248" y2="48" stroke="#5B21B6" stroke-width="1.5" />
+    <text x="20" y="74" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Cake Studio &amp; Snacks Queue</text>
+    <text x="20" y="98" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• 7-Stage Item Progression</text>
+    <text x="20" y="122" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• 1-Tap Out-of-Stock Alert</text>
+    <text x="20" y="146" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Rejection Reason Workflow</text>
+    <text x="20" y="170" font-family="'Consolas', monospace" font-size="11.5" font-weight="700" fill="#F472B6">→ kitchen_stock_alert Sync</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(609, 62)">
+    <rect width="268" height="190" rx="16" fill="url(#cardG)" stroke="#A78BFA" stroke-width="1.5" />
+    <circle cx="242" cy="24" r="5" fill="#A78BFA">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="20" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">🧾 Reception POS &amp; 80mm</text>
+    <line x1="20" y1="48" x2="248" y2="48" stroke="#5B21B6" stroke-width="1.5" />
+    <text x="20" y="74" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Live Active Table Bills</text>
+    <text x="20" y="98" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Cash, UPI, Card &amp; Split</text>
+    <text x="20" y="122" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Historical Order GST Lock</text>
+    <text x="20" y="146" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Direct 80mm Thermal Print</text>
+    <text x="20" y="170" font-family="'Consolas', monospace" font-size="11.5" font-weight="700" fill="#34D399">→ SmartReceiptModal Engine</text>
+  </g>
+
+  <!-- Pillar 4 -->
+  <g transform="translate(896, 62)">
+    <rect width="268" height="190" rx="16" fill="url(#cardG)" stroke="#10B981" stroke-width="1.5" />
+    <circle cx="242" cy="24" r="5" fill="#34D399">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="20" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">📦 Smart Inventory &amp; P&amp;L</text>
+    <line x1="20" y1="48" x2="248" y2="48" stroke="#5B21B6" stroke-width="1.5" />
+    <text x="20" y="74" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Recipe Ingredient Linking</text>
+    <text x="20" y="98" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Auto Stock Deduction</text>
+    <text x="20" y="122" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Low-Stock Socket Alerts</text>
+    <text x="20" y="146" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#DDD6FE">• Sold vs. Unsold Wastage</text>
+    <text x="20" y="170" font-family="'Consolas', monospace" font-size="11.5" font-weight="700" fill="#FDE047">→ Daily Expense &amp; Net Profit</text>
+  </g>
+
+  <!-- BOTTOM BAR: 8 ADMIN TABS -->
+  <text x="600" y="285" font-family="'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#C4B5FD" text-anchor="middle" letter-spacing="1">
+    🖥️ 8-TAB ADMIN &amp; RECEPTION ERP MODULES (DESKTOP SIDEBAR • TABLET RAIL • MOBILE RADIAL MENU)
+  </text>
+
+  <!-- Row 1 of 4 Admin Tabs -->
+  <g transform="translate(35, 305)" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">
+    <rect x="0" y="0" width="268" height="48" rx="12" fill="#4C1D95" stroke="#A78BFA" stroke-width="1.2" />
+    <text x="134" y="29" fill="#FFFFFF" text-anchor="middle">01. 📊 Overview &amp; AI Analytics</text>
+
+    <rect x="287" y="0" width="268" height="48" rx="12" fill="#5B21B6" stroke="#A78BFA" stroke-width="1.2" />
+    <text x="421" y="29" fill="#FFFFFF" text-anchor="middle">02. 🧾 Reception &amp; POS Billing</text>
+
+    <rect x="574" y="0" width="268" height="48" rx="12" fill="#4C1D95" stroke="#A78BFA" stroke-width="1.2" />
+    <text x="708" y="29" fill="#FFFFFF" text-anchor="middle">03. 🪑 Smart Table Floor Map</text>
+
+    <rect x="861" y="0" width="268" height="48" rx="12" fill="#5B21B6" stroke="#A78BFA" stroke-width="1.2" />
+    <text x="995" y="29" fill="#FFFFFF" text-anchor="middle">04. 🍔 Food &amp; Category Studio</text>
+  </g>
+
+  <!-- Row 2 of 4 Admin Tabs -->
+  <g transform="translate(35, 367)" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">
+    <rect x="0" y="0" width="268" height="48" rx="12" fill="#5B21B6" stroke="#A78BFA" stroke-width="1.2" />
+    <text x="134" y="29" fill="#FFFFFF" text-anchor="middle">05. 📈 Sold vs. Unsold Tracker</text>
+
+    <rect x="287" y="0" width="268" height="48" rx="12" fill="#4C1D95" stroke="#A78BFA" stroke-width="1.2" />
+    <text x="421" y="29" fill="#FFFFFF" text-anchor="middle">06. 📦 Smart Inventory ERP</text>
+
+    <rect x="574" y="0" width="268" height="48" rx="12" fill="#5B21B6" stroke="#A78BFA" stroke-width="1.2" />
+    <text x="708" y="29" fill="#FFFFFF" text-anchor="middle">07. 💼 Accounts &amp; Finance P&amp;L</text>
+
+    <rect x="861" y="0" width="268" height="48" rx="12" fill="#4C1D95" stroke="#A78BFA" stroke-width="1.2" />
+    <text x="995" y="29" fill="#FFFFFF" text-anchor="middle">08. 💸 Daily Expense Ledger</text>
+  </g>
+</svg>

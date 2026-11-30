@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" height="100%">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E0942" />
+      <stop offset="50%" stop-color="#4C1D95" />
+      <stop offset="100%" stop-color="#0B051D" />
+    </linearGradient>
+    <linearGradient id="footWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#EC4899" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#5B21B6" stop-opacity="0.5" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="130" rx="20" fill="url(#footBg)" />
+  <rect x="1.5" y="1.5" width="1197" height="127" rx="18.5" fill="none" stroke="#8B5CF6" stroke-width="1.5" stroke-opacity="0.5" />
+
+  <path fill="url(#footWave)" d="M0,45 C320,95 620,5 920,65 C1060,90 1140,55 1200,45 L1200,130 L0,130 Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,45 C320,95 620,5 920,65 C1060,90 1140,55 1200,45 L1200,130 L0,130 Z;
+              M0,65 C320,15 620,95 920,35 C1060,20 1140,75 1200,60 L1200,130 L0,130 Z;
+              M0,45 C320,95 620,5 920,65 C1060,90 1140,55 1200,45 L1200,130 L0,130 Z" />
+  </path>
+
+  <text x="600" y="56" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+    ⭐ If you like CakeFlow AI, don&apos;t forget to Star the Repository! ⭐
+  </text>
+  <text x="600" y="92" font-family="'Consolas', 'Courier New', monospace" font-size="14" font-weight="700" fill="#E9D5FF" text-anchor="middle">
+    Crafted with ❤️ by Jegathis M  •  Full Stack Developer And Software Developer  •  github.com/J-egathis
+  </text>
+</svg>

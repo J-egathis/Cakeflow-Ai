@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B051D" />
+      <stop offset="45%" stop-color="#2E1065" />
+      <stop offset="80%" stop-color="#4C1D95" />
+      <stop offset="100%" stop-color="#1E0942" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" />
+      <stop offset="50%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4C1D95" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0.75" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#EC4899" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#4C1D95" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5B21B6" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#3B0764" stop-opacity="0.6" />
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#4C1D95" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#4C1D95" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8B5CF6" stroke-width="0.6" stroke-opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="1200" height="420" rx="24" fill="url(#bgGrad)" />
+  <rect width="1200" height="420" rx="24" fill="url(#grid)" />
+  <rect x="2" y="2" width="1196" height="416" rx="22" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.5" />
+
+  <!-- Animated Floating Glow Orbs -->
+  <circle cx="180" cy="110" r="170" fill="url(#orb1)">
+    <animate attributeName="cx" values="180;250;180" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="110;150;110" dur="6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1020" cy="290" r="190" fill="url(#orb2)">
+    <animate attributeName="cx" values="1020;940;1020" dur="9s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="290;230;290" dur="7s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Bottom Waves -->
+  <path fill="url(#waveGrad1)" d="M0,340 C300,290 600,390 900,330 C1050,300 1150,340 1200,350 L1200,420 L0,420 Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,340 C300,290 600,390 900,330 C1050,300 1150,340 1200,350 L1200,420 L0,420 Z;
+              M0,350 C300,380 600,290 900,360 C1050,380 1150,320 1200,335 L1200,420 L0,420 Z;
+              M0,340 C300,290 600,390 900,330 C1050,300 1150,340 1200,350 L1200,420 L0,420 Z" />
+  </path>
+  <path fill="url(#waveGrad2)" d="M0,365 C250,400 550,320 850,375 C1020,400 1120,360 1200,370 L1200,420 L0,420 Z">
+    <animate attributeName="d" dur="5.5s" repeatCount="indefinite"
+      values="M0,365 C250,400 550,320 850,375 C1020,400 1120,360 1200,370 L1200,420 L0,420 Z;
+              M0,375 C250,330 550,405 850,350 C1020,335 1120,385 1200,360 L1200,420 L0,420 Z;
+              M0,365 C250,400 550,320 850,375 C1020,400 1120,360 1200,370 L1200,420 L0,420 Z" />
+  </path>
+
+  <!-- Animated Sparkle Stars -->
+  <g fill="#DDD6FE">
+    <circle cx="110" cy="70" r="2.5">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1080" cy="80" r="3">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="960" cy="140" r="2">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="230" cy="270" r="2.5">
+      <animate attributeName="opacity" values="0.9;0.1;0.9" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Left Animated Vector Emblem (Smart QR + Cake Icon) -->
+  <g transform="translate(85, 95)">
+    <rect x="0" y="0" width="150" height="150" rx="32" fill="url(#cardGrad)" stroke="#A78BFA" stroke-width="2" />
+    <!-- Orbiting Glowing Dot -->
+    <circle cx="75" cy="75" r="64" fill="none" stroke="#8B5CF6" stroke-width="1.5" stroke-dasharray="8 8" opacity="0.6">
+      <animateTransform attributeName="transform" type="rotate" from="0 75 75" to="360 75 75" dur="14s" repeatCount="indefinite" />
+    </circle>
+    <!-- Stylized Layered Cake Vector -->
+    <path d="M40,95 L110,95 C113,95 115,97 115,100 L115,115 C115,118 113,120 110,120 L40,120 C37,120 35,118 35,115 L35,100 C35,97 37,95 40,95 Z" fill="#EC4899" />
+    <path d="M46,72 L104,72 C107,72 109,74 109,77 L109,93 L41,93 L41,77 C41,74 43,72 46,72 Z" fill="#A78BFA" />
+    <!-- Frosting wave -->
+    <path d="M41,82 Q50,90 58,82 T75,82 T92,82 T109,82" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+    <!-- Candle + Animated Flame -->
+    <rect x="71" y="50" width="8" height="22" rx="3" fill="#FDE047" />
+    <path d="M75,32 C81,40 81,47 75,49 C69,47 69,40 75,32 Z" fill="#F97316" filter="url(#glow)">
+      <animateTransform attributeName="transform" type="scale" values="1 1; 1.08 0.94; 1 1" additive="sum" dur="0.9s" repeatCount="indefinite" />
+      <animate attributeName="fill" values="#F97316;#FACC15;#F97316" dur="0.9s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Right Animated Vector Emblem (Live KDS + QR Radar) -->
+  <g transform="translate(965, 95)">
+    <rect x="0" y="0" width="150" height="150" rx="32" fill="url(#cardGrad)" stroke="#A78BFA" stroke-width="2" />
+    <!-- QR Corner Squares -->
+    <rect x="28" y="28" width="32" height="32" rx="6" fill="none" stroke="#DDD6FE" stroke-width="4" />
+    <rect x="37" y="37" width="14" height="14" rx="2" fill="#A78BFA" />
+    <rect x="90" y="28" width="32" height="32" rx="6" fill="none" stroke="#DDD6FE" stroke-width="4" />
+    <rect x="99" y="37" width="14" height="14" rx="2" fill="#EC4899" />
+    <rect x="28" y="90" width="32" height="32" rx="6" fill="none" stroke="#DDD6FE" stroke-width="4" />
+    <rect x="37" y="99" width="14" height="14" rx="2" fill="#EC4899" />
+    <!-- QR Data Matrix -->
+    <rect x="70" y="70" width="12" height="12" rx="2" fill="#FFFFFF" />
+    <rect x="90" y="90" width="12" height="12" rx="2" fill="#A78BFA" />
+    <rect x="110" y="90" width="12" height="32" rx="2" fill="#DDD6FE" />
+    <rect x="90" y="110" width="14" height="12" rx="2" fill="#EC4899" />
+    <!-- Animated Laser Scan Line -->
+    <line x1="22" y1="30" x2="128" y2="30" stroke="#F43F5E" stroke-width="3" stroke-linecap="round" filter="url(#glow)">
+      <animate attributeName="y1" values="26;124;26" dur="2.6s" repeatCount="indefinite" />
+      <animate attributeName="y2" values="26;124;26" dur="2.6s" repeatCount="indefinite" />
+    </line>
+  </g>
+
+  <!-- Center Hero Badge -->
+  <g transform="translate(415, 38)">
+    <rect x="0" y="0" width="370" height="34" rx="17" fill="#1E103C" stroke="#8B5CF6" stroke-width="1.5" />
+    <circle cx="22" cy="17" r="5" fill="#10B981">
+      <animate attributeName="r" values="4;7;4" dur="1.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0.4;1" dur="1.5s" repeatCount="indefinite" />
+    </circle>
+    <text x="195" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#DDD6FE" text-anchor="middle" letter-spacing="1.5">
+      ROYAL VIOLET EDITION • REAL-TIME ERP
+    </text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="600" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">
+    CakeFlow <tspan fill="url(#accentGrad)">AI</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="196" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#E9D5FF" text-anchor="middle" letter-spacing="0.5">
+    Smart QR Table Ordering • Dual-Department Kitchen KDS • 8-Tab Admin &amp; POS Billing
+  </text>
+
+  <!-- Animated Feature Ticker Box -->
+  <g transform="translate(260, 224)">
+    <rect x="0" y="0" width="680" height="44" rx="12" fill="#13092B" fill-opacity="0.85" stroke="#7C3AED" stroke-width="1.5" />
+    <text x="340" y="27" font-family="'Consolas', 'Courier New', monospace" font-size="15" font-weight="700" fill="#A78BFA" text-anchor="middle">
+      ⚡ Zero-Login QR Menu  |  👨‍🍳 Live Socket.IO KDS  |  🧾 80mm Thermal POS  |  🐬 MySQL 8
+      <animate attributeName="fill" values="#A78BFA;#F472B6;#C4B5FD;#A78BFA" dur="4s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Bottom Tech Stack Pills inside SVG -->
+  <g transform="translate(150, 305)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">
+    <!-- Pill 1 -->
+    <g transform="translate(0, 0)">
+      <rect width="125" height="36" rx="10" fill="#4C1D95" stroke="#A78BFA" stroke-width="1.2" />
+      <text x="62.5" y="23" fill="#FFFFFF" text-anchor="middle">⚛️ React 19.2</text>
+    </g>
+    <!-- Pill 2 -->
+    <g transform="translate(140, 0)">
+      <rect width="140" height="36" rx="10" fill="#5B21B6" stroke="#A78BFA" stroke-width="1.2" />
+      <text x="70" y="23" fill="#FFFFFF" text-anchor="middle">📘 TypeScript 6</text>
+    </g>
+    <!-- Pill 3 -->
+    <g transform="translate(295, 0)">
+      <rect width="135" height="36" rx="10" fill="#4C1D95" stroke="#A78BFA" stroke-width="1.2" />
+      <text x="67.5" y="23" fill="#FFFFFF" text-anchor="middle">🎨 Tailwind v4</text>
+    </g>
+    <!-- Pill 4 -->
+    <g transform="translate(445, 0)">
+      <rect width="145" height="36" rx="10" fill="#5B21B6" stroke="#A78BFA" stroke-width="1.2" />
+      <text x="72.5" y="23" fill="#FFFFFF" text-anchor="middle">🟢 Node + Express</text>
+    </g>
+    <!-- Pill 5 -->
+    <g transform="translate(605, 0)">
+      <rect width="135" height="36" rx="10" fill="#4C1D95" stroke="#A78BFA" stroke-width="1.2" />
+      <text x="67.5" y="23" fill="#FFFFFF" text-anchor="middle">⚡ Socket.IO 4</text>
+    </g>
+    <!-- Pill 6 -->
+    <g transform="translate(755, 0)">
+      <rect width="145" height="36" rx="10" fill="#5B21B6" stroke="#A78BFA" stroke-width="1.2" />
+      <text x="72.5" y="23" fill="#FFFFFF" text-anchor="middle">🐬 MySQL + ORM</text>
+    </g>
+  </g>
+</svg>
